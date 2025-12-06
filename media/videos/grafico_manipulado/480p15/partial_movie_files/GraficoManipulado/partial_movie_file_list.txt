@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/Lucas/PycharmProjects/aula_math/media/videos/grafico_manipulado/480p15/partial_movie_files/GraficoManipulado/1584795214_239428386_223132457.mp4'
+file 'file:C:/Users/Lucas/PycharmProjects/aula_math/media/videos/grafico_manipulado/480p15/partial_movie_files/GraficoManipulado/4072820271_1839128356_4118890695.mp4'
+file 'file:C:/Users/Lucas/PycharmProjects/aula_math/media/videos/grafico_manipulado/480p15/partial_movie_files/GraficoManipulado/4072820271_1405886596_2016709223.mp4'
+file 'file:C:/Users/Lucas/PycharmProjects/aula_math/media/videos/grafico_manipulado/480p15/partial_movie_files/GraficoManipulado/4072820271_1839128356_786501286.mp4'
+file 'file:C:/Users/Lucas/PycharmProjects/aula_math/media/videos/grafico_manipulado/480p15/partial_movie_files/GraficoManipulado/4072820271_854860911_335149390.mp4'
+file 'file:C:/Users/Lucas/PycharmProjects/aula_math/media/videos/grafico_manipulado/480p15/partial_movie_files/GraficoManipulado/4072820271_1782270769_3568998475.mp4'
+file 'file:C:/Users/Lucas/PycharmProjects/aula_math/media/videos/grafico_manipulado/480p15/partial_movie_files/GraficoManipulado/4072820271_2013470575_809347118.mp4'
+file 'file:C:/Users/Lucas/PycharmProjects/aula_math/media/videos/grafico_manipulado/480p15/partial_movie_files/GraficoManipulado/4072820271_1377611823_656236174.mp4'
+file 'file:C:/Users/Lucas/PycharmProjects/aula_math/media/videos/grafico_manipulado/480p15/partial_movie_files/GraficoManipulado/4072820271_1734327179_1712409886.mp4'

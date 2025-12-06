@@ -1,0 +1,5 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/Lucas/PycharmProjects/aula_math/media/videos/potencia/480p15/partial_movie_files/PotenciaFracionaria/1584795214_107811562_223132457.mp4'
+file 'file:C:/Users/Lucas/PycharmProjects/aula_math/media/videos/potencia/480p15/partial_movie_files/PotenciaFracionaria/4072820271_57617132_3953095728.mp4'
+file 'file:C:/Users/Lucas/PycharmProjects/aula_math/media/videos/potencia/480p15/partial_movie_files/PotenciaFracionaria/4072820271_926574120_489133056.mp4'
+file 'file:C:/Users/Lucas/PycharmProjects/aula_math/media/videos/potencia/480p15/partial_movie_files/PotenciaFracionaria/4072820271_2408024828_3346495517.mp4'
